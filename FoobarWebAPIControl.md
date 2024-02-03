@@ -1,0 +1,1 @@
+Helper actions to control foobar2k by using this [Component](https://www.foobar2000.org/components/view/foo_beefweb)
