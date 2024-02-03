@@ -1,1 +1,1 @@
-Welcome to the Streamer.bot-Actions wiki!
+GitHub keeps adding this home page.
