@@ -1,0 +1,1 @@
+This is heavily based on some decompiled source of an older build of Streamer.Bot. The primary modification is allowing user delay amounts instead of a hard coded delay.
